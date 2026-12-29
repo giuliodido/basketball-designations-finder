@@ -1,0 +1,149 @@
+{
+  "schema_version": 9,
+  "settings": {
+    "timeout_seconds": 5,
+    "request_delay_seconds": 0,
+    "cache_ttl_seconds": 0
+  },
+  "fip_catalog": {
+    "schema_version": 3,
+    "last_sync_utc": "",
+    "sources": []
+  },
+  "groups": {
+    "ARBITRO": [
+      "SERIE C"
+    ],
+    "UDC": [
+      "REGIONALI"
+    ]
+  },
+  "competitions": [
+    {
+      "id": "demo_serie_c",
+      "name": "Serie C Maschile",
+      "enabled": true,
+      "aliases": [
+        "serie c"
+      ],
+      "fip_scope": "DYNAMIC",
+      "fip_code": "DEMO-C",
+      "catalog_origin": "FIP",
+      "catalog_available": true,
+      "source_region": "Lombardia",
+      "source_gender": "M",
+      "fip_params": {
+        "group": "campionati-regionali",
+        "sesso": "M",
+        "comitato_codice": "RLO",
+        "regione_codice": "LO"
+      },
+      "fip_sources": [
+        {
+          "source_id": "demo",
+          "source_label": "Demo",
+          "region": "Lombardia",
+          "gender": "M",
+          "params": {
+            "group": "campionati-regionali",
+            "sesso": "M",
+            "comitato_codice": "RLO",
+            "regione_codice": "LO"
+          }
+        }
+      ]
+    },
+    {
+      "id": "demo_u17",
+      "name": "U17 Eccellenza Maschile",
+      "enabled": true,
+      "aliases": [
+        "u17*eccellenza"
+      ],
+      "fip_scope": "DYNAMIC",
+      "fip_code": "DEMO-U17",
+      "catalog_origin": "FIP",
+      "catalog_available": true,
+      "source_region": "Lombardia",
+      "source_gender": "M",
+      "fip_params": {
+        "group": "campionati-regionali",
+        "sesso": "M",
+        "comitato_codice": "RLO",
+        "regione_codice": "LO"
+      },
+      "fip_sources": [
+        {
+          "source_id": "demo",
+          "source_label": "Demo",
+          "region": "Lombardia",
+          "gender": "M",
+          "params": {
+            "group": "campionati-regionali",
+            "sesso": "M",
+            "comitato_codice": "RLO",
+            "regione_codice": "LO"
+          }
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "ref_rossi",
+      "kind": "ARBITRO",
+      "group": "SERIE C",
+      "first_name": "Mario",
+      "last_name": "Rossi",
+      "active": true,
+      "all_competitions": true,
+      "competition_ids": []
+    },
+    {
+      "id": "ref_bianchi",
+      "kind": "ARBITRO",
+      "group": "SERIE C",
+      "first_name": "Luca",
+      "last_name": "Bianchi",
+      "active": true,
+      "all_competitions": true,
+      "competition_ids": []
+    },
+    {
+      "id": "ref_ferrari",
+      "kind": "ARBITRO",
+      "group": "SERIE C",
+      "first_name": "Giorgio",
+      "last_name": "Ferrari",
+      "active": true,
+      "all_competitions": true,
+      "competition_ids": []
+    },
+    {
+      "id": "udc_verdi",
+      "kind": "UDC",
+      "group": "REGIONALI",
+      "first_name": "Anna",
+      "last_name": "Verdi",
+      "active": true,
+      "all_competitions": true,
+      "competition_ids": [],
+      "territories": [
+        "LOMBARDIA"
+      ]
+    },
+    {
+      "id": "udc_neri",
+      "kind": "UDC",
+      "group": "REGIONALI",
+      "first_name": "Paolo",
+      "last_name": "Neri",
+      "active": true,
+      "all_competitions": true,
+      "competition_ids": [],
+      "territories": [
+        "LOMBARDIA"
+      ]
+    }
+  ]
+}
